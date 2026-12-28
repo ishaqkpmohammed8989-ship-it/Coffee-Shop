@@ -1,4 +1,4 @@
-# Ember Coffee House
+# Ember Coffee
 
 A fictional React and Vite demo. Photos from Unsplash. Prices are in US dollars.
 

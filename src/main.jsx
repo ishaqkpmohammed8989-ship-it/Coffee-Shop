@@ -14,7 +14,7 @@ function Header() {
   const [open, setOpen] = useState(false)
   return <header id="home">
     <div className="wrap bar">
-      <a className="brand" href="#home"><Coffee size={34}/>Ember</a>
+      <a className="brand" href="#home"><Coffee size={34}/>Ember Coffee</a>
       <button className="toggle" aria-label="Toggle navigation" aria-expanded={open} onClick={() => setOpen(!open)}>
         {open ? <X/> : <Menu/>}
       </button>
@@ -54,7 +54,7 @@ function App() {
     <main>
       <section className="hero">
         <div className="wrap">
-          <div className="label"><Bean size={19}/> Ember Coffee House</div>
+          <div className="label"><Bean size={19}/> Ember Coffee</div>
           <h1>Good coffee.<br/><em>Slow mornings.</em></h1>
           <p>Small-batch coffee, fresh milk and a quiet corner to call your own.</p>
           <a className="cta" href="#menu">Explore Menu <ArrowDown size={18}/></a>
@@ -65,13 +65,13 @@ function App() {
         <div className="wrap section story">
           <img loading="lazy" src="/friends.jpg" alt="Friends raising three cups of coffee"/>
           <div><h2>About Us</h2>
-            <p>Ember started with three friends and a Saturday ritual. We’d brew a pot, pull up chairs and talk until the coffee went cold.</p>
+            <p>Ember Coffee started with three friends and a Saturday ritual. We’d brew a pot, pull up chairs and talk until the coffee went cold.</p>
             <p>Today we bring that same unhurried pace to our coffee house. We grind each dose to order and always leave room at the table for one more.</p>
           </div>
         </div>
       </section>
     </main>
-    <footer className="wrap">Ember Coffee House · Demo<a href="#home">Back to top <ArrowUp size={16}/></a></footer>
+    <footer className="wrap">Ember Coffee · Demo<a href="#home">Back to top <ArrowUp size={16}/></a></footer>
   </>
 }
 
